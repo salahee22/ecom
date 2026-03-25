@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie Produits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <div class="page-wrapper">
+
+    <header class="header">
+      <div class="theme-btn-wrapper anim-fade-down">
+        <button id="themeToggle" class="toggle-btn">
+          <span class="icon-sun">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </span>
+          <span class="icon-moon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </span>
+          Changer le thème
+        </button>
+      </div>
+
+      <div class="hero anim-fade-up">
+        <div class="hero-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/>
+            <path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/>
+          </svg>
+        </div>
+        <h1 class="hero-title">Galerie Produits</h1>
+        <p class="hero-subtitle">
+          Découvrez notre sélection exclusive d'articles conçus avec passion.
+          Survolez les cartes pour voir la magie opérer.
+        </p>
+      </div>
+    </header>
+
+    <main class="gallery">
+
+      <article class="card" data-delay="0">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Produit 1" class="card-img">
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Produit 1</h3>
+          <p class="card-desc">Description du produit. Un article de haute qualité conçu pour répondre à tous vos besoins avec élégance.</p>
+          <button class="buy-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cart-icon">
+              <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+            </svg>
+            Acheter
+            <span class="btn-shimmer"></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="card" data-delay="150">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" alt="Produit 2" class="card-img">
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Produit 2</h3>
+          <p class="card-desc">Description du produit. Alliant performance et design minimaliste, parfait pour votre quotidien.</p>
+          <button class="buy-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cart-icon">
+              <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+            </svg>
+            Acheter
+            <span class="btn-shimmer"></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="card" data-delay="300">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="Produit 3" class="card-img">
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Produit 3</h3>
+          <p class="card-desc">Description du produit. L'innovation à portée de main, offrant une expérience utilisateur exceptionnelle.</p>
+          <button class="buy-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cart-icon">
+              <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+            </svg>
+            Acheter
+            <span class="btn-shimmer"></span>
+          </button>
+        </div>
+      </article>
+
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Galerie Produits. Démo d'interface moderne.</p>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
